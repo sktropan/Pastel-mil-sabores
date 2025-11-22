@@ -44,7 +44,7 @@ fun HomeScreen(navController: NavController) {
             .fillMaxSize()
     ) {
         Text(
-            text = "Bienvenido a LevelUp Store",
+            text = "Bienvenido a Pasteleria Store",
             fontSize = 24.sp,
             fontWeight = FontWeight.Bold,
             color = Color(0xFF4A148C)
@@ -53,7 +53,7 @@ fun HomeScreen(navController: NavController) {
         Spacer(modifier = Modifier.height(8.dp))
 
         Text(
-            text = "Productos gaming disponibles",
+            text = "Pasteles disponibles",
             fontSize = 18.sp,
             color = Color(0xFF757575)
         )
@@ -102,7 +102,7 @@ fun ProductoItem(producto: Producto) {
 }
 
 private fun obtieneImagen(context: android.content.Context, imagen: String?): Int {
-    val nombre = imagen?.replace(".png", "") ?.replace(".jpg", "") ?: "logocircular"
+    val nombre = imagen?.replace(".png", "") ?.replace(".jpg", "") ?.replace(".jpeg", "")?: "logocircular"
     val resourceId = context.resources.getIdentifier(nombre, "drawable", context.packageName)
-    return if (resourceId == 0) R.drawable.logocircular else resourceId
+    return if (resourceId == 0) R.drawable.logoc else resourceId
 }

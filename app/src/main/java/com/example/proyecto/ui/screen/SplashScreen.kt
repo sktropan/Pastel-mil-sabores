@@ -30,7 +30,7 @@ fun SplashScreen(navController: NavController) {
 
     ) {
         Image(
-            painter = painterResource(id = R.drawable.level),
+            painter = painterResource(id = R.drawable.logoc),
             contentDescription = "Logo LevelUp",
             modifier = Modifier.size(300.dp)
 

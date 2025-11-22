@@ -21,6 +21,7 @@ import androidx.compose.ui.draw.alpha
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.layout.ContentScale
 import androidx.compose.ui.res.painterResource
+import androidx.compose.ui.text.font.FontFamily
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.input.PasswordVisualTransformation
 import androidx.compose.ui.unit.dp
@@ -28,7 +29,7 @@ import androidx.compose.ui.unit.sp
 import androidx.lifecycle.viewmodel.compose.viewModel
 import androidx.navigation.NavController
 import com.example.proyecto.R
-import com.example.proyecto.ui.components.BotonLevelUp
+import com.example.proyecto.ui.components.BotonPastel
 import com.example.proyecto.ui.components.CampoTexto
 import com.example.proyecto.ui.components.TituloText
 import com.example.proyecto.viewmodel.LoginViewModel
@@ -50,12 +51,12 @@ fun LoginScreen(navController: NavController) {
     ) {
         // Imagen de fondo
         Image(
-            painter = painterResource(id = R.drawable.logo),
-            contentDescription = "Fondo LevelUp login",
+            painter = painterResource(id = R.drawable.logop),
+            contentDescription = "Fondo login",
             contentScale = ContentScale.Crop,
             modifier = Modifier
                 .fillMaxSize()
-                .alpha(0.9f)
+                .alpha(0.5f)
         )
 
         // Contenido principal
@@ -67,16 +68,17 @@ fun LoginScreen(navController: NavController) {
                 .padding(horizontal = 32.dp)
         ) {
             // Título
-            TituloText("LEVEL UP")
+            TituloText("PASTELERIA")
 
             Spacer(modifier = Modifier.height(8.dp))
 
             // Subtítulo
             Text(
-                text = "GAMER STORE",
-                fontSize = 18.sp,
+                text = "MIL SABORES",
+                fontSize = 30.sp,
                 fontWeight = FontWeight.Medium,
-                color = Color.White,
+                fontFamily = FontFamily.Cursive,
+                color = Color.Red,
                 letterSpacing = 1.sp
             )
 
@@ -114,7 +116,7 @@ fun LoginScreen(navController: NavController) {
                 }
 
                 // Boton
-                BotonLevelUp(
+                BotonPastel(
                     "Ingresar",
                     onClickAccion = {
                         CoroutineScope(Dispatchers.IO).launch {

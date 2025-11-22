@@ -18,7 +18,7 @@ import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 
 @Composable
-fun BotonLevelUp(texto: String, onClickAccion: () -> Unit) {
+fun BotonPastel(texto: String, onClickAccion: () -> Unit) {
     Button(
         onClick = onClickAccion,
         modifier = Modifier
